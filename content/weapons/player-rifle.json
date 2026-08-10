@@ -1,0 +1,15 @@
+{
+  "id": "weapon.player-rifle",
+  "name": "壁垒守军自动步枪",
+  "attackPower": 100,
+  "skillIds": ["skill.weapon.rifle"],
+  "magazine": 30,
+  "reloadDurationSec": 3,
+  "muzzleAnchorId": "anchor.player-muzzle",
+  "presentation": {
+    "texture": "/assets/sprites/player-gunner/final/clean.png",
+    "projectileColor": "#32d8ff",
+    "projectileSize": 7.92
+  },
+  "tags": ["auto-fire", "player-core"]
+}

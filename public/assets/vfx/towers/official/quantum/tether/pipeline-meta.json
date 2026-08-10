@@ -1,0 +1,155 @@
+{
+  "target": "asset",
+  "mode": "idle",
+  "prompt": "",
+  "role": "",
+  "input": "F:\\T8demo\\T8-demo-04\\public\\assets\\vfx\\towers\\official\\quantum\\tether-raw-sheet.png",
+  "threshold": 100,
+  "edge_threshold": 150,
+  "duration": 200,
+  "rows": 1,
+  "cols": 4,
+  "cell_size": 128,
+  "fit_scale": 0.84,
+  "trim_border": 4,
+  "edge_clean_depth": 3,
+  "align": "center",
+  "shared_scale": true,
+  "component_mode": "all",
+  "component_padding": 4,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "quantum-tether-1",
+    "quantum-tether-2",
+    "quantum-tether-3",
+    "quantum-tether-4"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        543,
+        724
+      ],
+      "component_mode": "all",
+      "component_count": 92,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        18,
+        269,
+        519,
+        438
+      ],
+      "edge_touch": false,
+      "output_size": [
+        107,
+        36
+      ],
+      "paste_position": [
+        10,
+        46
+      ]
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        543,
+        0,
+        1086,
+        724
+      ],
+      "component_mode": "all",
+      "component_count": 80,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        16,
+        277,
+        508,
+        432
+      ],
+      "edge_touch": false,
+      "output_size": [
+        105,
+        33
+      ],
+      "paste_position": [
+        11,
+        47
+      ]
+    },
+    {
+      "grid": [
+        0,
+        2
+      ],
+      "source_box": [
+        1086,
+        0,
+        1629,
+        724
+      ],
+      "component_mode": "all",
+      "component_count": 87,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        24,
+        293,
+        520,
+        415
+      ],
+      "edge_touch": false,
+      "output_size": [
+        106,
+        26
+      ],
+      "paste_position": [
+        11,
+        51
+      ]
+    },
+    {
+      "grid": [
+        0,
+        3
+      ],
+      "source_box": [
+        1629,
+        0,
+        2172,
+        724
+      ],
+      "component_mode": "all",
+      "component_count": 83,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        39,
+        285,
+        490,
+        418
+      ],
+      "edge_touch": false,
+      "output_size": [
+        96,
+        28
+      ],
+      "paste_position": [
+        16,
+        50
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

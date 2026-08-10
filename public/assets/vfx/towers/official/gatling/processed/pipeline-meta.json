@@ -1,0 +1,155 @@
+{
+  "target": "asset",
+  "mode": "projectile",
+  "prompt": "",
+  "role": "",
+  "input": "F:\\T8demo\\T8-demo-04\\public\\assets\\vfx\\towers\\official\\gatling\\raw-sheet.png",
+  "threshold": 100,
+  "edge_threshold": 150,
+  "duration": 200,
+  "rows": 1,
+  "cols": 4,
+  "cell_size": 128,
+  "fit_scale": 0.84,
+  "trim_border": 4,
+  "edge_clean_depth": 3,
+  "align": "center",
+  "shared_scale": true,
+  "component_mode": "all",
+  "component_padding": 4,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "gatling-tracer-1",
+    "gatling-tracer-2",
+    "gatling-tracer-3",
+    "gatling-tracer-4"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        443,
+        887
+      ],
+      "component_mode": "all",
+      "component_count": 3,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        60,
+        394,
+        386,
+        485
+      ],
+      "edge_touch": false,
+      "output_size": [
+        106,
+        29
+      ],
+      "paste_position": [
+        11,
+        49
+      ]
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        443,
+        0,
+        886,
+        887
+      ],
+      "component_mode": "all",
+      "component_count": 5,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        57,
+        393,
+        384,
+        485
+      ],
+      "edge_touch": false,
+      "output_size": [
+        107,
+        30
+      ],
+      "paste_position": [
+        10,
+        49
+      ]
+    },
+    {
+      "grid": [
+        0,
+        2
+      ],
+      "source_box": [
+        886,
+        0,
+        1329,
+        887
+      ],
+      "component_mode": "all",
+      "component_count": 4,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        49,
+        392,
+        377,
+        485
+      ],
+      "edge_touch": false,
+      "output_size": [
+        107,
+        30
+      ],
+      "paste_position": [
+        10,
+        49
+      ]
+    },
+    {
+      "grid": [
+        0,
+        3
+      ],
+      "source_box": [
+        1329,
+        0,
+        1772,
+        887
+      ],
+      "component_mode": "all",
+      "component_count": 2,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        51,
+        394,
+        377,
+        485
+      ],
+      "edge_touch": false,
+      "output_size": [
+        106,
+        29
+      ],
+      "paste_position": [
+        11,
+        49
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

@@ -1,0 +1,43 @@
+{
+  "source": "F:\\GameResearch\\KingdomRushAlliance_Extracted\\art_assets\\sprites\\ipadhd_bc3\\go_towers_dwarf",
+  "baseAsset": "tower_dwarf_build.png",
+  "bodyAsset": "tower_dwarf_dwarf_lvl1_0001.png..0230.png",
+  "frameSize": [
+    208,
+    224
+  ],
+  "frameCount": 45,
+  "directionBlocks": {
+    "side": [
+      1,
+      46
+    ],
+    "diagonal_down": [
+      47,
+      92
+    ],
+    "down": [
+      93,
+      138
+    ],
+    "up": [
+      139,
+      184
+    ],
+    "diagonal_up": [
+      185,
+      230
+    ]
+  },
+  "directions": [
+    "east",
+    "southeast",
+    "south",
+    "southwest",
+    "west",
+    "northwest",
+    "north",
+    "northeast"
+  ],
+  "note": "复用燃油塔的分离底座、5组方向动作、45帧攻击和8方向镜像规则。"
+}

@@ -1,0 +1,16 @@
+{
+  "source": "F:\\GameResearch\\KingdomRushAlliance_Extracted\\art_assets\\sprites\\ipadhd_bc3\\go_towers_arcane_wizard",
+  "frameCount": 45,
+  "directions": [
+    "east",
+    "southeast",
+    "south",
+    "southwest",
+    "west",
+    "northwest",
+    "north",
+    "northeast"
+  ],
+  "baseOffsetY": 90,
+  "note": "提取奥术法师塔基与五层施法动作，重组为八方向实验室资源"
+}

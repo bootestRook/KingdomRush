@@ -1,0 +1,164 @@
+{
+  "target": "asset",
+  "mode": "impact",
+  "prompt": "",
+  "role": "",
+  "input": "F:\\T8demo\\T8-demo-04\\public\\assets\\vfx\\towers\\official\\lightning\\bolt-raw-sheet.png",
+  "threshold": 100,
+  "edge_threshold": 150,
+  "duration": 200,
+  "rows": 1,
+  "cols": 4,
+  "cell_size": 128,
+  "fit_scale": 0.9,
+  "trim_border": 4,
+  "edge_clean_depth": 3,
+  "align": "center",
+  "shared_scale": true,
+  "component_mode": "all",
+  "component_padding": 4,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "lightning-bolt-1",
+    "lightning-bolt-2",
+    "lightning-bolt-3",
+    "lightning-bolt-4"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        429,
+        916
+      ],
+      "component_mode": "all",
+      "component_count": 204,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        130,
+        12,
+        316,
+        858
+      ],
+      "edge_touch": false,
+      "output_size": [
+        23,
+        109
+      ],
+      "paste_position": [
+        52,
+        9
+      ]
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        429,
+        0,
+        858,
+        916
+      ],
+      "component_mode": "all",
+      "component_count": 248,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        99,
+        0,
+        325,
+        882
+      ],
+      "edge_touch": true,
+      "output_size": [
+        29,
+        113
+      ],
+      "paste_position": [
+        49,
+        7
+      ]
+    },
+    {
+      "grid": [
+        0,
+        2
+      ],
+      "source_box": [
+        858,
+        0,
+        1287,
+        916
+      ],
+      "component_mode": "all",
+      "component_count": 337,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        10,
+        0,
+        375,
+        894
+      ],
+      "edge_touch": true,
+      "output_size": [
+        47,
+        115
+      ],
+      "paste_position": [
+        40,
+        6
+      ]
+    },
+    {
+      "grid": [
+        0,
+        3
+      ],
+      "source_box": [
+        1287,
+        0,
+        1716,
+        916
+      ],
+      "component_mode": "all",
+      "component_count": 223,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        36,
+        20,
+        293,
+        875
+      ],
+      "edge_touch": false,
+      "output_size": [
+        33,
+        110
+      ],
+      "paste_position": [
+        47,
+        9
+      ]
+    }
+  ],
+  "edge_touch_frames": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ]
+  ]
+}

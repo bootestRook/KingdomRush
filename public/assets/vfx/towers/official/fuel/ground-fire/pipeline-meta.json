@@ -1,0 +1,219 @@
+{
+  "target": "asset",
+  "mode": "idle",
+  "prompt": "",
+  "role": "",
+  "input": "F:\\T8demo\\T8-demo-04\\public\\assets\\vfx\\towers\\official\\fuel\\ground-fire-raw-sheet.png",
+  "threshold": 100,
+  "edge_threshold": 150,
+  "duration": 200,
+  "rows": 3,
+  "cols": 2,
+  "cell_size": 128,
+  "fit_scale": 0.84,
+  "trim_border": 4,
+  "edge_clean_depth": 3,
+  "align": "center",
+  "shared_scale": true,
+  "component_mode": "all",
+  "component_padding": 4,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "fuel-fire-1",
+    "fuel-fire-2",
+    "fuel-fire-3",
+    "fuel-fire-4",
+    "fuel-fire-5",
+    "fuel-fire-6"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        627,
+        418
+      ],
+      "component_mode": "all",
+      "component_count": 14,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        99,
+        140,
+        554,
+        357
+      ],
+      "edge_touch": false,
+      "output_size": [
+        101,
+        48
+      ],
+      "paste_position": [
+        13,
+        40
+      ]
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        627,
+        0,
+        1254,
+        418
+      ],
+      "component_mode": "all",
+      "component_count": 14,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        66,
+        121,
+        528,
+        358
+      ],
+      "edge_touch": false,
+      "output_size": [
+        102,
+        52
+      ],
+      "paste_position": [
+        13,
+        38
+      ]
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        418,
+        627,
+        836
+      ],
+      "component_mode": "all",
+      "component_count": 13,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        82,
+        76,
+        566,
+        324
+      ],
+      "edge_touch": false,
+      "output_size": [
+        107,
+        55
+      ],
+      "paste_position": [
+        10,
+        36
+      ]
+    },
+    {
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        627,
+        418,
+        1254,
+        836
+      ],
+      "component_mode": "all",
+      "component_count": 9,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        60,
+        81,
+        536,
+        321
+      ],
+      "edge_touch": false,
+      "output_size": [
+        105,
+        53
+      ],
+      "paste_position": [
+        11,
+        37
+      ]
+    },
+    {
+      "grid": [
+        2,
+        0
+      ],
+      "source_box": [
+        0,
+        836,
+        627,
+        1254
+      ],
+      "component_mode": "all",
+      "component_count": 14,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        83,
+        20,
+        567,
+        296
+      ],
+      "edge_touch": false,
+      "output_size": [
+        107,
+        61
+      ],
+      "paste_position": [
+        10,
+        33
+      ]
+    },
+    {
+      "grid": [
+        2,
+        1
+      ],
+      "source_box": [
+        627,
+        836,
+        1254,
+        1254
+      ],
+      "component_mode": "all",
+      "component_count": 9,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        56,
+        52,
+        535,
+        296
+      ],
+      "edge_touch": false,
+      "output_size": [
+        106,
+        54
+      ],
+      "paste_position": [
+        11,
+        37
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

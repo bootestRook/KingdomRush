@@ -1,0 +1,110 @@
+{
+  "id": "tower-catalog.emerald-bastion",
+  "towers": [
+    {
+      "id": "tower.gatling",
+      "name": "矮人炮塔",
+      "buildCost": 0,
+      "attackPower": 100,
+      "skillIds": ["skill.tower.gatling"],
+      "moveCooldownSec": 90,
+      "sellBlockSec": 90,
+      "presentation": {
+        "texture": "/assets/sprites/towers/research/dwarf-lvl1/base.png",
+        "actionTextures": [
+          "/assets/sprites/towers/research/dwarf-lvl1/body-east-0001.png",
+          "/assets/sprites/towers/research/dwarf-lvl1/body-east-0002.png",
+          "/assets/sprites/towers/research/dwarf-lvl1/body-east-0003.png",
+          "/assets/sprites/towers/research/dwarf-lvl1/body-east-0004.png"
+        ],
+        "icon": "/assets/sprites/towers/research/dwarf-lvl1/icon.png",
+        "scale": 1
+      },
+      "tags": ["projectile", "physical", "channel"]
+    },
+    {
+      "id": "tower.fuel",
+      "name": "燃油塔",
+      "buildCost": 0,
+      "attackPower": 100,
+      "skillIds": ["skill.tower.fuel"],
+      "moveCooldownSec": 90,
+      "sellBlockSec": 90,
+      "presentation": {
+        "texture": "/assets/sprites/towers/official/fuel/attack-1.png",
+        "actionTextures": [
+          "/assets/sprites/towers/official/fuel/attack-1.png",
+          "/assets/sprites/towers/official/fuel/attack-2.png",
+          "/assets/sprites/towers/official/fuel/attack-3.png",
+          "/assets/sprites/towers/official/fuel/attack-4.png"
+        ],
+        "icon": "/assets/ui/build-wheel/official/fuel/single-1.png",
+        "scale": 1
+      },
+      "tags": ["projectile", "fire", "area"]
+    },
+    {
+      "id": "tower.ice",
+      "name": "冰封塔",
+      "buildCost": 0,
+      "attackPower": 100,
+      "skillIds": ["skill.tower.ice"],
+      "moveCooldownSec": 90,
+      "sellBlockSec": 90,
+      "presentation": {
+        "texture": "/assets/sprites/towers/official/ice/attack-1.png",
+        "actionTextures": [
+          "/assets/sprites/towers/official/ice/attack-1.png",
+          "/assets/sprites/towers/official/ice/attack-2.png",
+          "/assets/sprites/towers/official/ice/attack-3.png",
+          "/assets/sprites/towers/official/ice/attack-4.png"
+        ],
+        "icon": "/assets/ui/build-wheel/official/ice/single-1.png",
+        "scale": 1
+      },
+      "tags": ["instant", "frost", "slow"]
+    },
+    {
+      "id": "tower.lightning",
+      "name": "引雷塔",
+      "buildCost": 0,
+      "attackPower": 100,
+      "skillIds": ["skill.tower.lightning"],
+      "moveCooldownSec": 90,
+      "sellBlockSec": 90,
+      "presentation": {
+        "texture": "/assets/sprites/towers/official/lightning/attack-1.png",
+        "actionTextures": [
+          "/assets/sprites/towers/official/lightning/attack-1.png",
+          "/assets/sprites/towers/official/lightning/attack-2.png",
+          "/assets/sprites/towers/official/lightning/attack-3.png",
+          "/assets/sprites/towers/official/lightning/attack-4.png"
+        ],
+        "icon": "/assets/ui/build-wheel/official/lightning/single-1.png",
+        "scale": 1
+      },
+      "tags": ["delayed", "lightning", "area"]
+    },
+    {
+      "id": "tower.quantum",
+      "name": "量子塔",
+      "buildCost": 0,
+      "attackPower": 100,
+      "skillIds": ["skill.tower.quantum"],
+      "moveCooldownSec": 90,
+      "sellBlockSec": 90,
+      "presentation": {
+        "texture": "/assets/sprites/towers/official/quantum/attack-1.png",
+        "actionTextures": [
+          "/assets/sprites/towers/official/quantum/attack-1.png",
+          "/assets/sprites/towers/official/quantum/attack-2.png",
+          "/assets/sprites/towers/official/quantum/attack-3.png",
+          "/assets/sprites/towers/official/quantum/attack-4.png"
+        ],
+        "icon": "/assets/ui/build-wheel/official/quantum/single-1.png",
+        "scale": 1
+      },
+      "tags": ["control", "energy", "capture"]
+    }
+  ]
+}

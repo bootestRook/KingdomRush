@@ -1,0 +1,801 @@
+{
+  "id": "wave-set.emerald-bastion.20-waves",
+  "mapId": "map.emerald-bastion.desert-loop",
+  "weaponId": "weapon.player-rifle",
+  "towerCatalogId": "tower-catalog.emerald-bastion",
+  "affixCatalogId": "affix-catalog.emerald-bastion",
+  "completionPolicy": "all-spawned-and-defeated",
+  "maxLivingEnemies": 75,
+  "spawnPatterns": [
+    {
+      "id": "spawn-pattern.reference-single",
+      "name": "参考单只节奏",
+      "formation": "line",
+      "batchSize": 1,
+      "unitIntervalSec": 1,
+      "batchIntervalSec": 1
+    }
+  ],
+  "waves": [
+    {
+      "wave": 1,
+      "startLevel": 1,
+      "endLevel": 2,
+      "attackMultiplier": 1,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+          "id": "wave.01.raider.01",
+          "enemyId": "enemy.raider",
+          "count": 4,
+          "patternId": "spawn-pattern.reference-single",
+          "triggerAtSec": 0,
+          "healthMultiplier": 1,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 2,
+      "startLevel": 2,
+      "endLevel": 3,
+      "attackMultiplier": 1.055,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.02.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 4,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 12,
+          "healthMultiplier": 1.2,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.02.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 2,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 13,
+          "healthMultiplier": 1.2,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 3,
+      "startLevel": 3,
+      "endLevel": 4,
+      "attackMultiplier": 1.113,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.03.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 4,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 25,
+          "healthMultiplier": 1.4,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.03.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 4,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 26,
+          "healthMultiplier": 1.4,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 4,
+      "startLevel": 4,
+      "endLevel": 5,
+      "attackMultiplier": 1.174,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.04.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 4,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 34,
+          "healthMultiplier": 1.6,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.04.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 6,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 35,
+          "healthMultiplier": 1.6,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 5,
+      "startLevel": 5,
+      "endLevel": 6,
+      "attackMultiplier": 1.239,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.05.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 10,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 44,
+          "healthMultiplier": 1.8,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.05.runner.02",
+         "enemyId": "enemy.runner",
+         "count": 2,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 45,
+          "healthMultiplier": 1.8,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 6,
+      "startLevel": 6,
+      "endLevel": 7,
+      "attackMultiplier": 1.307,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.06.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 10,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 57,
+          "healthMultiplier": 2,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.06.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 4,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 58,
+          "healthMultiplier": 2,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.06.runner.03",
+         "enemyId": "enemy.runner",
+         "count": 4,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 59,
+          "healthMultiplier": 2,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 7,
+      "startLevel": 7,
+      "endLevel": 8,
+      "attackMultiplier": 1.379,
+      "speedMultiplier": 1,
+      "eliteWave": true,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.07.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 12,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 70,
+          "healthMultiplier": 2.2,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.07.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 5,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 71,
+          "healthMultiplier": 2.2,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.07.runner.03",
+         "enemyId": "enemy.runner",
+         "count": 5,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 72,
+          "healthMultiplier": 2.2,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.07.elite.04",
+         "enemyId": "enemy.fanatic-elite",
+         "count": 1,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 73,
+          "healthMultiplier": 2.2,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 8,
+      "startLevel": 8,
+      "endLevel": 9,
+      "attackMultiplier": 1.455,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.08.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 10,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 83,
+          "healthMultiplier": 2.4,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.08.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 8,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 84,
+          "healthMultiplier": 2.4,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.08.runner.03",
+         "enemyId": "enemy.runner",
+         "count": 8,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 85,
+          "healthMultiplier": 2.4,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 9,
+      "startLevel": 9,
+      "endLevel": 10,
+      "attackMultiplier": 1.535,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.09.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 10,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 101,
+          "healthMultiplier": 2.6,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.09.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 10,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 102,
+          "healthMultiplier": 2.6,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.09.runner.03",
+         "enemyId": "enemy.runner",
+         "count": 10,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 103,
+          "healthMultiplier": 2.6,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 10,
+      "startLevel": 10,
+      "endLevel": 11,
+      "attackMultiplier": 1.619,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.10.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 10,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 121,
+          "healthMultiplier": 2.8,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.10.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 12,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 122,
+          "healthMultiplier": 2.8,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.10.runner.03",
+         "enemyId": "enemy.runner",
+         "count": 12,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 123,
+          "healthMultiplier": 2.8,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 11,
+      "startLevel": 11,
+      "endLevel": 12,
+      "attackMultiplier": 1.708,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.11.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 15,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 135,
+          "healthMultiplier": 3,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.11.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 19,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 136,
+          "healthMultiplier": 3,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.11.runner.03",
+         "enemyId": "enemy.runner",
+         "count": 13,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 137,
+          "healthMultiplier": 3,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 12,
+      "startLevel": 12,
+      "endLevel": 13,
+      "attackMultiplier": 1.802,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.12.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 17,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 153,
+          "healthMultiplier": 3.2,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.12.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 19,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 154,
+          "healthMultiplier": 3.2,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.12.runner.03",
+         "enemyId": "enemy.runner",
+         "count": 17,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 155,
+          "healthMultiplier": 3.2,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 13,
+      "startLevel": 13,
+      "endLevel": 14,
+      "attackMultiplier": 1.901,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.13.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 17,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 170,
+          "healthMultiplier": 3.4,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.13.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 19,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 171,
+          "healthMultiplier": 3.4,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.13.runner.03",
+         "enemyId": "enemy.runner",
+         "count": 23,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 172,
+          "healthMultiplier": 3.4,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 14,
+      "startLevel": 14,
+      "endLevel": 15,
+      "attackMultiplier": 2.006,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.14.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 19,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 191,
+          "healthMultiplier": 3.6,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.14.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 29,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 192,
+          "healthMultiplier": 3.6,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.14.runner.03",
+         "enemyId": "enemy.runner",
+         "count": 17,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 193,
+          "healthMultiplier": 3.6,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 15,
+      "startLevel": 15,
+      "endLevel": 16,
+      "attackMultiplier": 2.116,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": true,
+      "spawns": [
+        {
+         "id": "wave.15.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 13,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 211,
+          "healthMultiplier": 3.8,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.15.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 33,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 212,
+          "healthMultiplier": 3.8,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.15.runner.03",
+         "enemyId": "enemy.runner",
+         "count": 25,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 213,
+          "healthMultiplier": 3.8,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.15.boss.04",
+         "enemyId": "enemy.desert-titan-boss",
+         "count": 1,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 214,
+          "healthMultiplier": 3.8,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 16,
+      "startLevel": 16,
+      "endLevel": 17,
+      "attackMultiplier": 2.232,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.16.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 13,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 235,
+          "healthMultiplier": 4,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.16.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 37,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 236,
+          "healthMultiplier": 4,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.16.runner.03",
+         "enemyId": "enemy.runner",
+         "count": 33,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 237,
+          "healthMultiplier": 4,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 17,
+      "startLevel": 17,
+      "endLevel": 18,
+      "attackMultiplier": 2.355,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.17.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 17,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 262,
+          "healthMultiplier": 4.2,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.17.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 39,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 263,
+          "healthMultiplier": 4.2,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.17.runner.03",
+         "enemyId": "enemy.runner",
+         "count": 39,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 264,
+          "healthMultiplier": 4.2,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 18,
+      "startLevel": 18,
+      "endLevel": 19,
+      "attackMultiplier": 2.485,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.18.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 19,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 289,
+          "healthMultiplier": 4.4,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.18.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 45,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 290,
+          "healthMultiplier": 4.4,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.18.runner.03",
+         "enemyId": "enemy.runner",
+         "count": 43,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 291,
+          "healthMultiplier": 4.4,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 19,
+      "startLevel": 19,
+      "endLevel": 20,
+      "attackMultiplier": 2.621,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.19.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 19,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 311,
+          "healthMultiplier": 4.6,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.19.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 47,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 312,
+          "healthMultiplier": 4.6,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.19.runner.03",
+         "enemyId": "enemy.runner",
+         "count": 53,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 313,
+          "healthMultiplier": 4.6,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    },
+    {
+      "wave": 20,
+      "startLevel": 20,
+      "endLevel": 20,
+      "attackMultiplier": 2.766,
+      "speedMultiplier": 1,
+      "eliteWave": false,
+      "bossWave": false,
+      "spawns": [
+        {
+         "id": "wave.20.raider.01",
+         "enemyId": "enemy.raider",
+         "count": 21,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 338,
+          "healthMultiplier": 4.8,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.20.brute.02",
+         "enemyId": "enemy.brute",
+         "count": 53,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 339,
+          "healthMultiplier": 4.8,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        },
+        {
+         "id": "wave.20.runner.03",
+         "enemyId": "enemy.runner",
+         "count": 57,
+         "patternId": "spawn-pattern.reference-single",
+         "triggerAtSec": 340,
+          "healthMultiplier": 4.8,
+          "spawnGate": 1,
+          "lanePolicy": "random-seeded"
+        }
+      ]
+    }
+  ]
+}

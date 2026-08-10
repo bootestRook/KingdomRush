@@ -1,0 +1,1269 @@
+{
+  "id": "affix-catalog.emerald-bastion",
+  "choiceRules": {
+    "choicesPerLevel": 3,
+    "levelUpTiming": "wave-end",
+    "randomSource": "seeded",
+    "noDuplicatesInChoice": true,
+    "excludeCappedAffixes": true,
+    "guaranteeWeaponChoice": true,
+    "guaranteeTowerUnlockUntilAllUnlocked": true
+  },
+  "pools": [
+    {
+      "id": "affix-pool.weapon.player-rifle",
+      "name": "玩家枪械",
+      "targetId": "weapon.player-rifle"
+    },
+    {
+      "id": "affix-pool.tower-unlock",
+      "name": "塔型解锁",
+      "targetId": "tower-catalog.emerald-bastion"
+    },
+    {
+      "id": "affix-pool.tower.gatling",
+      "name": "加特林塔",
+      "targetId": "tower.gatling"
+    },
+    {
+      "id": "affix-pool.tower.fuel",
+      "name": "燃油塔",
+      "targetId": "tower.fuel"
+    },
+    { "id": "affix-pool.tower.ice", "name": "冰封塔", "targetId": "tower.ice" },
+    {
+      "id": "affix-pool.tower.lightning",
+      "name": "引雷塔",
+      "targetId": "tower.lightning"
+    },
+    {
+      "id": "affix-pool.tower.quantum",
+      "name": "量子塔",
+      "targetId": "tower.quantum"
+    }
+  ],
+  "affixes": [
+    {
+      "id": "affix.rifle.bullet-explosion",
+      "sourceGroupId": "1001",
+      "sourceId": "300101",
+      "name": "子弹爆炸",
+      "poolId": "affix-pool.weapon.player-rifle",
+      "category": "weapon.projectile",
+      "targetKind": "weapon",
+      "targetId": "weapon.player-rifle",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.rifle.damage", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "projectile-impact-area",
+          "skillId": "skill.weapon.rifle",
+          "radius": 80,
+          "damageCoefficient": 0.3,
+          "damageType": "physical"
+        }
+      ],
+      "description": "子弹命中怪物后爆炸",
+      "tags": ["weapon", "projectile", "explosion"]
+    },
+    {
+      "id": "affix.rifle.bullet-split",
+      "sourceGroupId": "1001",
+      "sourceId": "300102",
+      "name": "分裂子弹",
+      "poolId": "affix-pool.weapon.player-rifle",
+      "category": "weapon.projectile",
+      "targetKind": "weapon",
+      "targetId": "weapon.player-rifle",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.rifle.damage", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "projectile-impact-split",
+          "skillId": "skill.weapon.rifle",
+          "count": 2,
+          "damageCoefficient": 0.15,
+          "damageType": "physical"
+        }
+      ],
+      "description": "子弹命中怪物后释放2个次级子弹",
+      "tags": ["weapon", "projectile", "split"]
+    },
+    {
+      "id": "affix.rifle.damage",
+      "sourceGroupId": "1001",
+      "sourceId": "300103",
+      "name": "伤害增幅",
+      "poolId": "affix-pool.weapon.player-rifle",
+      "category": "weapon.stat",
+      "targetKind": "weapon",
+      "targetId": "weapon.player-rifle",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 4,
+      "minPlayerLevel": 2,
+      "requirements": [],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.weapon.rifle",
+          "field": "damage",
+          "rate": 0.6
+        }
+      ],
+      "description": "子弹伤害+60%",
+      "tags": ["weapon", "damage"]
+    },
+    {
+      "id": "affix.rifle.fire-rate",
+      "sourceGroupId": "1001",
+      "sourceId": "300104",
+      "name": "极速射击",
+      "poolId": "affix-pool.weapon.player-rifle",
+      "category": "weapon.cooldown",
+      "targetKind": "weapon",
+      "targetId": "weapon.player-rifle",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 2,
+      "minPlayerLevel": 2,
+      "requirements": [],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.weapon.rifle",
+          "field": "cooldownRecoveryRate",
+          "rate": 0.1
+        }
+      ],
+      "description": "射速+10%",
+      "tags": ["weapon", "cooldown"]
+    },
+    {
+      "id": "affix.rifle.burst",
+      "sourceGroupId": "1001",
+      "sourceId": "300105",
+      "name": "连发",
+      "poolId": "affix-pool.weapon.player-rifle",
+      "category": "weapon.sequence",
+      "targetKind": "weapon",
+      "targetId": "weapon.player-rifle",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 3,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.rifle.damage", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.weapon.rifle",
+          "field": "shotCount",
+          "amount": 1
+        },
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.weapon.rifle",
+          "field": "damage",
+          "rate": -0.2
+        }
+      ],
+      "description": "每次射击连发数+1，伤害-20%",
+      "tags": ["weapon", "sequence"]
+    },
+    {
+      "id": "affix.rifle.volley",
+      "sourceGroupId": "1001",
+      "sourceId": "300106",
+      "name": "齐射",
+      "poolId": "affix-pool.weapon.player-rifle",
+      "category": "weapon.projectile",
+      "targetKind": "weapon",
+      "targetId": "weapon.player-rifle",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 3,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.rifle.damage", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.weapon.rifle",
+          "field": "projectilesPerShot",
+          "amount": 1
+        },
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.weapon.rifle",
+          "field": "damage",
+          "rate": -0.2
+        }
+      ],
+      "description": "子弹弹道数量+1，伤害-20%",
+      "tags": ["weapon", "projectile"]
+    },
+    {
+      "id": "affix.rifle.penetration",
+      "sourceGroupId": "1001",
+      "sourceId": "300107",
+      "name": "子弹穿透",
+      "poolId": "affix-pool.weapon.player-rifle",
+      "category": "weapon.projectile",
+      "targetKind": "weapon",
+      "targetId": "weapon.player-rifle",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 3,
+      "minPlayerLevel": 2,
+      "requirements": [],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.weapon.rifle",
+          "field": "penetration",
+          "amount": 1
+        },
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.weapon.rifle",
+          "field": "damage",
+          "rate": -0.2
+        }
+      ],
+      "description": "子弹穿透+1，伤害-20%",
+      "tags": ["weapon", "penetration"]
+    },
+    {
+      "id": "affix.rifle.explosion-damage",
+      "sourceGroupId": "1001",
+      "sourceId": "300108",
+      "name": "爆炸增伤",
+      "poolId": "affix-pool.weapon.player-rifle",
+      "category": "weapon.projectile",
+      "targetKind": "weapon",
+      "targetId": "weapon.player-rifle",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [
+        { "affixId": "affix.rifle.bullet-explosion", "minStacks": 1 }
+      ],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.weapon.rifle",
+          "field": "secondaryDamage",
+          "rate": 0.8
+        }
+      ],
+      "description": "子弹爆炸伤害+80%",
+      "tags": ["weapon", "explosion"]
+    },
+    {
+      "id": "affix.rifle.explosion-area",
+      "sourceGroupId": "1001",
+      "sourceId": "300109",
+      "name": "爆炸扩散",
+      "poolId": "affix-pool.weapon.player-rifle",
+      "category": "weapon.projectile",
+      "targetKind": "weapon",
+      "targetId": "weapon.player-rifle",
+      "rarity": "rare",
+      "weight": 30,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [
+        { "affixId": "affix.rifle.bullet-explosion", "minStacks": 1 }
+      ],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.weapon.rifle",
+          "field": "areaRadiusRate",
+          "rate": 0.6
+        }
+      ],
+      "description": "子弹爆炸范围+60%",
+      "tags": ["weapon", "explosion"]
+    },
+    {
+      "id": "affix.rifle.split-damage",
+      "sourceGroupId": "1001",
+      "sourceId": "300110",
+      "name": "分裂子弹增伤",
+      "poolId": "affix-pool.weapon.player-rifle",
+      "category": "weapon.projectile",
+      "targetKind": "weapon",
+      "targetId": "weapon.player-rifle",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [
+        { "affixId": "affix.rifle.bullet-split", "minStacks": 1 }
+      ],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.weapon.rifle",
+          "field": "secondaryDamage",
+          "rate": 1
+        }
+      ],
+      "description": "次级子弹伤害+100%",
+      "tags": ["weapon", "split"]
+    },
+
+    {
+      "id": "affix.unlock.gatling",
+      "sourceGroupId": "1001",
+      "sourceId": "1000",
+      "name": "加特林塔",
+      "poolId": "affix-pool.tower-unlock",
+      "category": "tower.unlock",
+      "targetKind": "tower-unlock",
+      "targetId": "tower.gatling",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [],
+      "excludedAffixIds": [],
+      "effects": [{ "kind": "unlock-tower" }],
+      "description": "解锁加特林塔",
+      "tags": ["unlock"]
+    },
+    {
+      "id": "affix.gatling.damage",
+      "sourceGroupId": "1001",
+      "sourceId": "1001",
+      "name": "伤害增幅",
+      "poolId": "affix-pool.tower.gatling",
+      "category": "tower.stat",
+      "targetKind": "tower",
+      "targetId": "tower.gatling",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 3,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.unlock.gatling", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.gatling",
+          "field": "damage",
+          "rate": 0.6
+        }
+      ],
+      "description": "加特林子弹伤害+60%",
+      "tags": ["tower", "damage"]
+    },
+    {
+      "id": "affix.gatling.long-burst",
+      "sourceGroupId": "1001",
+      "sourceId": "1002",
+      "name": "集中爆发",
+      "poolId": "affix-pool.tower.gatling",
+      "category": "tower.sequence",
+      "targetKind": "tower",
+      "targetId": "tower.gatling",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.gatling.damage", "minStacks": 1 }],
+      "excludedAffixIds": ["affix.gatling.high-frequency"],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.gatling",
+          "field": "durationRate",
+          "rate": 0.5
+        },
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.gatling",
+          "field": "cooldownRate",
+          "rate": 0.2
+        }
+      ],
+      "description": "连续发射时间+50%，冷却+20%",
+      "tags": ["tower", "sequence"]
+    },
+    {
+      "id": "affix.gatling.high-frequency",
+      "sourceGroupId": "1001",
+      "sourceId": "1003",
+      "name": "高频输出",
+      "poolId": "affix-pool.tower.gatling",
+      "category": "tower.sequence",
+      "targetKind": "tower",
+      "targetId": "tower.gatling",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.gatling.damage", "minStacks": 1 }],
+      "excludedAffixIds": ["affix.gatling.long-burst"],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.gatling",
+          "field": "durationRate",
+          "rate": -0.3
+        },
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.gatling",
+          "field": "cooldownRate",
+          "rate": -0.15
+        }
+      ],
+      "description": "连续发射时间-30%，冷却-15%",
+      "tags": ["tower", "sequence"]
+    },
+    {
+      "id": "affix.gatling.armor-break",
+      "sourceGroupId": "1001",
+      "sourceId": "1004",
+      "name": "枪林弹雨",
+      "poolId": "affix-pool.tower.gatling",
+      "category": "tower.status",
+      "targetKind": "tower",
+      "targetId": "tower.gatling",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.unlock.gatling", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "damage-status-proc",
+          "skillId": "skill.tower.gatling",
+          "statusId": "status.armor-break",
+          "chance": 0.3,
+          "durationMs": 3000
+        }
+      ],
+      "description": "加特林子弹命中目标有30%概率添加50%的破甲效果，持续3秒",
+      "tags": ["tower", "status"]
+    },
+    {
+      "id": "affix.gatling.penetration",
+      "sourceGroupId": "1001",
+      "sourceId": "1005",
+      "name": "子弹穿透",
+      "poolId": "affix-pool.tower.gatling",
+      "category": "tower.projectile",
+      "targetKind": "tower",
+      "targetId": "tower.gatling",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 3,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.unlock.gatling", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.gatling",
+          "field": "penetration",
+          "amount": 1
+        },
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.gatling",
+          "field": "damage",
+          "rate": -0.2
+        }
+      ],
+      "description": "子弹穿透+1，伤害-20%",
+      "tags": ["tower", "penetration"]
+    },
+    {
+      "id": "affix.gatling.range",
+      "sourceGroupId": "1001",
+      "sourceId": "1006",
+      "name": "零件改装",
+      "poolId": "affix-pool.tower.gatling",
+      "category": "tower.stat",
+      "targetKind": "tower",
+      "targetId": "tower.gatling",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 2,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.unlock.gatling", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.gatling",
+          "field": "rangeRate",
+          "rate": 0.1
+        }
+      ],
+      "description": "加特林塔索敌范围+10%",
+      "tags": ["tower", "range"]
+    },
+
+    {
+      "id": "affix.unlock.fuel",
+      "sourceGroupId": "1001",
+      "sourceId": "2000",
+      "name": "燃油塔",
+      "poolId": "affix-pool.tower-unlock",
+      "category": "tower.unlock",
+      "targetKind": "tower-unlock",
+      "targetId": "tower.fuel",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [],
+      "excludedAffixIds": [],
+      "effects": [{ "kind": "unlock-tower" }],
+      "description": "解锁燃油塔",
+      "tags": ["unlock"]
+    },
+    {
+      "id": "affix.fuel.fast-reload",
+      "sourceGroupId": "1001",
+      "sourceId": "2001",
+      "name": "快速填装",
+      "poolId": "affix-pool.tower.fuel",
+      "category": "tower.skill",
+      "targetKind": "tower",
+      "targetId": "tower.fuel",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.fuel.explosive", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.fuel",
+          "field": "damage",
+          "rate": -0.2
+        },
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.fuel",
+          "field": "cooldownRate",
+          "rate": -0.1
+        }
+      ],
+      "description": "爆炸伤害-20%，冷却-10%",
+      "tags": ["tower", "cooldown"]
+    },
+    {
+      "id": "affix.fuel.spread",
+      "sourceGroupId": "1001",
+      "sourceId": "2002",
+      "name": "火势扩散",
+      "poolId": "affix-pool.tower.fuel",
+      "category": "tower.area",
+      "targetKind": "tower",
+      "targetId": "tower.fuel",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.fuel.explosive", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.fuel",
+          "field": "areaRadiusRate",
+          "rate": 0.5
+        },
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.fuel",
+          "field": "periodicDamage",
+          "rate": -0.25
+        }
+      ],
+      "description": "地面燃烧范围+50%，地面燃烧伤害-25%",
+      "tags": ["tower", "area"]
+    },
+    {
+      "id": "affix.fuel.multi-release",
+      "sourceGroupId": "1001",
+      "sourceId": "2003",
+      "name": "多重燃油",
+      "poolId": "affix-pool.tower.fuel",
+      "category": "tower.skill",
+      "targetKind": "tower",
+      "targetId": "tower.fuel",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.fuel.explosive", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "add-casts",
+          "skillId": "skill.tower.fuel",
+          "count": 1,
+          "targetPolicy": "different-first"
+        },
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.fuel",
+          "field": "periodicDamage",
+          "rate": -0.25
+        }
+      ],
+      "description": "释放次数+1，地面燃烧伤害-25%",
+      "tags": ["tower", "multi-cast"]
+    },
+    {
+      "id": "affix.fuel.explosive",
+      "sourceGroupId": "1001",
+      "sourceId": "2004",
+      "name": "改良炸药",
+      "poolId": "affix-pool.tower.fuel",
+      "category": "tower.skill",
+      "targetKind": "tower",
+      "targetId": "tower.fuel",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 2,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.unlock.fuel", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.fuel",
+          "field": "damage",
+          "rate": 0.6
+        }
+      ],
+      "description": "爆炸伤害+60%",
+      "tags": ["tower", "damage"]
+    },
+    {
+      "id": "affix.fuel.refined",
+      "sourceGroupId": "1001",
+      "sourceId": "2005",
+      "name": "精炼燃料",
+      "poolId": "affix-pool.tower.fuel",
+      "category": "tower.skill",
+      "targetKind": "tower",
+      "targetId": "tower.fuel",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 2,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.unlock.fuel", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.fuel",
+          "field": "periodicDamage",
+          "rate": 1
+        }
+      ],
+      "description": "地面燃烧伤害+100%",
+      "tags": ["tower", "damage"]
+    },
+    {
+      "id": "affix.fuel.burning",
+      "sourceGroupId": "1001",
+      "sourceId": "2006",
+      "name": "燃油灼烧",
+      "poolId": "affix-pool.tower.fuel",
+      "category": "tower.status",
+      "targetKind": "tower",
+      "targetId": "tower.fuel",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.fuel.refined", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "damage-status-proc",
+          "skillId": "skill.tower.fuel",
+          "statusId": "status.burn",
+          "chance": 1,
+          "triggerOn": "periodic",
+          "durationMs": 3000
+        }
+      ],
+      "description": "地面燃烧造成会对目标添加3秒的燃烧效果",
+      "tags": ["tower", "status"]
+    },
+
+    {
+      "id": "affix.unlock.ice",
+      "sourceGroupId": "1001",
+      "sourceId": "3000",
+      "name": "冰封塔",
+      "poolId": "affix-pool.tower-unlock",
+      "category": "tower.unlock",
+      "targetKind": "tower-unlock",
+      "targetId": "tower.ice",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [],
+      "excludedAffixIds": [],
+      "effects": [{ "kind": "unlock-tower" }],
+      "description": "解锁冰封塔",
+      "tags": ["unlock"]
+    },
+    {
+      "id": "affix.ice.damage",
+      "sourceGroupId": "1001",
+      "sourceId": "3001",
+      "name": "冰封增伤",
+      "poolId": "affix-pool.tower.ice",
+      "category": "tower.skill",
+      "targetKind": "tower",
+      "targetId": "tower.ice",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 3,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.unlock.ice", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.ice",
+          "field": "damage",
+          "rate": 0.6
+        }
+      ],
+      "description": "伤害+60%",
+      "tags": ["tower", "damage"]
+    },
+    {
+      "id": "affix.ice.area",
+      "sourceGroupId": "1001",
+      "sourceId": "3002",
+      "name": "冰封扩散",
+      "poolId": "affix-pool.tower.ice",
+      "category": "tower.area",
+      "targetKind": "tower",
+      "targetId": "tower.ice",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 2,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.unlock.ice", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.ice",
+          "field": "areaRadiusRate",
+          "rate": 0.45
+        }
+      ],
+      "description": "伤害范围+45%",
+      "tags": ["tower", "area"]
+    },
+    {
+      "id": "affix.ice.slow",
+      "sourceGroupId": "1001",
+      "sourceId": "3003",
+      "name": "冰霜凝滞",
+      "poolId": "affix-pool.tower.ice",
+      "category": "tower.status",
+      "targetKind": "tower",
+      "targetId": "tower.ice",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.ice.damage", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.ice",
+          "field": "moveSpeedMultiplier",
+          "amount": 0.4
+        }
+      ],
+      "description": "降低移速效果提升至60%",
+      "tags": ["tower", "status"]
+    },
+    {
+      "id": "affix.ice.freeze",
+      "sourceGroupId": "1001",
+      "sourceId": "3004",
+      "name": "冰封万里",
+      "poolId": "affix-pool.tower.ice",
+      "category": "tower.status",
+      "targetKind": "tower",
+      "targetId": "tower.ice",
+      "rarity": "rare",
+      "weight": 30,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.ice.slow", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "damage-status-proc",
+          "skillId": "skill.tower.ice",
+          "statusId": "status.freeze",
+          "chance": 0.75,
+          "durationMs": 2000
+        }
+      ],
+      "description": "造成伤害时有75%概率对目标添加冻结效果，持续2秒",
+      "tags": ["tower", "status"]
+    },
+    {
+      "id": "affix.ice.shards",
+      "sourceGroupId": "1001",
+      "sourceId": "3005",
+      "name": "冰凌冲击",
+      "poolId": "affix-pool.tower.ice",
+      "category": "tower.projectile",
+      "targetKind": "tower",
+      "targetId": "tower.ice",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [
+        { "affixId": "affix.ice.damage", "minStacks": 1 },
+        { "affixId": "affix.ice.area", "minStacks": 1 }
+      ],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "skill-activated-projectiles",
+          "skillId": "skill.tower.ice",
+          "count": 10,
+          "damageCoefficient": 1,
+          "damageType": "frost",
+          "speed": 900,
+          "range": 600
+        }
+      ],
+      "description": "释放技能时，向周围发射冰凌子弹",
+      "tags": ["tower", "projectile"]
+    },
+
+    {
+      "id": "affix.unlock.lightning",
+      "sourceGroupId": "1001",
+      "sourceId": "4000",
+      "name": "引雷塔",
+      "poolId": "affix-pool.tower-unlock",
+      "category": "tower.unlock",
+      "targetKind": "tower-unlock",
+      "targetId": "tower.lightning",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [],
+      "excludedAffixIds": [],
+      "effects": [{ "kind": "unlock-tower" }],
+      "description": "解锁引雷塔",
+      "tags": ["unlock"]
+    },
+    {
+      "id": "affix.lightning.damage",
+      "sourceGroupId": "1001",
+      "sourceId": "4001",
+      "name": "巨大雷电",
+      "poolId": "affix-pool.tower.lightning",
+      "category": "tower.skill",
+      "targetKind": "tower",
+      "targetId": "tower.lightning",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 3,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.unlock.lightning", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.lightning",
+          "field": "damage",
+          "rate": 0.6
+        }
+      ],
+      "description": "伤害+60%",
+      "tags": ["tower", "damage"]
+    },
+    {
+      "id": "affix.lightning.extra",
+      "sourceGroupId": "1001",
+      "sourceId": "4002",
+      "name": "额外雷电",
+      "poolId": "affix-pool.tower.lightning",
+      "category": "tower.skill",
+      "targetKind": "tower",
+      "targetId": "tower.lightning",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 2,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.unlock.lightning", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "add-casts",
+          "skillId": "skill.tower.lightning",
+          "count": 1,
+          "targetPolicy": "different-first"
+        },
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.lightning",
+          "field": "damage",
+          "rate": -0.3
+        }
+      ],
+      "description": "释放次数+1，伤害-30%",
+      "tags": ["tower", "multi-cast"]
+    },
+    {
+      "id": "affix.lightning.paralysis",
+      "sourceGroupId": "1001",
+      "sourceId": "4003",
+      "name": "高压麻痹",
+      "poolId": "affix-pool.tower.lightning",
+      "category": "tower.status",
+      "targetKind": "tower",
+      "targetId": "tower.lightning",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.lightning.damage", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "damage-status-proc",
+          "skillId": "skill.tower.lightning",
+          "statusId": "status.paralysis",
+          "chance": 1,
+          "durationMs": 1000
+        }
+      ],
+      "description": "造成伤害时对目标添加1秒的麻痹效果",
+      "tags": ["tower", "status"]
+    },
+    {
+      "id": "affix.lightning.fast",
+      "sourceGroupId": "1001",
+      "sourceId": "4004",
+      "name": "快速引雷",
+      "poolId": "affix-pool.tower.lightning",
+      "category": "tower.skill",
+      "targetKind": "tower",
+      "targetId": "tower.lightning",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.unlock.lightning", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.lightning",
+          "field": "damage",
+          "rate": -0.3
+        },
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.lightning",
+          "field": "cooldownRate",
+          "rate": -0.15
+        }
+      ],
+      "description": "伤害-30%，冷却-15%",
+      "tags": ["tower", "cooldown"]
+    },
+    {
+      "id": "affix.lightning.voltage",
+      "sourceGroupId": "1001",
+      "sourceId": "4005",
+      "name": "十万伏特",
+      "poolId": "affix-pool.tower.lightning",
+      "category": "tower.trigger",
+      "targetKind": "tower",
+      "targetId": "tower.lightning",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.lightning.damage", "minStacks": 3 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.lightning",
+          "field": "damage",
+          "rate": 1.5
+        },
+        {
+          "kind": "kill-cooldown-credit",
+          "skillId": "skill.tower.lightning",
+          "amount": 100,
+          "nextRound": true
+        }
+      ],
+      "description": "伤害+150%，造成伤害时每杀死单位当前冷却-0.1秒",
+      "tags": ["tower", "trigger"]
+    },
+    {
+      "id": "affix.lightning.focus",
+      "sourceGroupId": "1001",
+      "sourceId": "4006",
+      "name": "集中引雷",
+      "poolId": "affix-pool.tower.lightning",
+      "category": "tower.skill",
+      "targetKind": "tower",
+      "targetId": "tower.lightning",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.unlock.lightning", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.lightning",
+          "field": "rangeRate",
+          "rate": -0.7
+        },
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.lightning",
+          "field": "damage",
+          "rate": 1
+        }
+      ],
+      "description": "索敌范围-70%，伤害+100%",
+      "tags": ["tower", "range"]
+    },
+
+    {
+      "id": "affix.unlock.quantum",
+      "sourceGroupId": "1001",
+      "sourceId": "5000",
+      "name": "量子塔",
+      "poolId": "affix-pool.tower-unlock",
+      "category": "tower.unlock",
+      "targetKind": "tower-unlock",
+      "targetId": "tower.quantum",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [],
+      "excludedAffixIds": [],
+      "effects": [{ "kind": "unlock-tower" }],
+      "description": "解锁量子塔",
+      "tags": ["unlock"]
+    },
+    {
+      "id": "affix.quantum.damage",
+      "sourceGroupId": "1001",
+      "sourceId": "5001",
+      "name": "量子增伤",
+      "poolId": "affix-pool.tower.quantum",
+      "category": "tower.skill",
+      "targetKind": "tower",
+      "targetId": "tower.quantum",
+      "rarity": "common",
+      "weight": 100,
+      "maxStacks": 3,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.unlock.quantum", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.quantum",
+          "field": "damage",
+          "rate": 0.6
+        }
+      ],
+      "description": "伤害+60%",
+      "tags": ["tower", "damage"]
+    },
+    {
+      "id": "affix.quantum.collision",
+      "sourceGroupId": "1001",
+      "sourceId": "5002",
+      "name": "量子碰撞",
+      "poolId": "affix-pool.tower.quantum",
+      "category": "tower.control",
+      "targetKind": "tower",
+      "targetId": "tower.quantum",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.quantum.damage", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "control-periodic-damage",
+          "skillId": "skill.tower.quantum",
+          "tickMs": 1000,
+          "damageCoefficient": 0.45,
+          "damageType": "energy"
+        }
+      ],
+      "description": "控制期间目标每秒受到伤害",
+      "tags": ["tower", "control"]
+    },
+    {
+      "id": "affix.quantum.channel",
+      "sourceGroupId": "1001",
+      "sourceId": "5003",
+      "name": "量子通道",
+      "poolId": "affix-pool.tower.quantum",
+      "category": "tower.cooldown",
+      "targetKind": "tower",
+      "targetId": "tower.quantum",
+      "rarity": "rare",
+      "weight": 30,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.unlock.quantum", "minStacks": 1 }],
+      "excludedAffixIds": ["affix.quantum.control"],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.quantum",
+          "field": "cooldownRate",
+          "rate": -0.2
+        }
+      ],
+      "description": "冷却-20%",
+      "tags": ["tower", "cooldown"]
+    },
+    {
+      "id": "affix.quantum.blast",
+      "sourceGroupId": "1001",
+      "sourceId": "5004",
+      "name": "量子爆破",
+      "poolId": "affix-pool.tower.quantum",
+      "category": "tower.control",
+      "targetKind": "tower",
+      "targetId": "tower.quantum",
+      "rarity": "common",
+      "weight": 60,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [
+        { "affixId": "affix.quantum.damage", "minStacks": 1 },
+        { "affixId": "affix.quantum.collision", "minStacks": 1 }
+      ],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "control-release-area-damage",
+          "skillId": "skill.tower.quantum",
+          "damageCoefficient": 1,
+          "damageType": "energy",
+          "radius": 120
+        }
+      ],
+      "description": "将目标送回原来位置时造成一次范围伤害",
+      "tags": ["tower", "control"]
+    },
+    {
+      "id": "affix.quantum.control",
+      "sourceGroupId": "1001",
+      "sourceId": "5005",
+      "name": "量子控制",
+      "poolId": "affix-pool.tower.quantum",
+      "category": "tower.control",
+      "targetKind": "tower",
+      "targetId": "tower.quantum",
+      "rarity": "rare",
+      "weight": 30,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.unlock.quantum", "minStacks": 1 }],
+      "excludedAffixIds": ["affix.quantum.channel"],
+      "effects": [
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.quantum",
+          "field": "controlDurationMs",
+          "amount": 2000
+        },
+        {
+          "kind": "modify-skill-number",
+          "skillId": "skill.tower.quantum",
+          "field": "cooldownRate",
+          "rate": 0.3
+        }
+      ],
+      "description": "控制时长+2秒，冷却+30%",
+      "tags": ["tower", "control"]
+    },
+    {
+      "id": "affix.quantum.entanglement",
+      "sourceGroupId": "1001",
+      "sourceId": "5006",
+      "name": "量子纠缠",
+      "poolId": "affix-pool.tower.quantum",
+      "category": "tower.aura",
+      "targetKind": "tower",
+      "targetId": "tower.quantum",
+      "rarity": "rare",
+      "weight": 30,
+      "maxStacks": 1,
+      "minPlayerLevel": 2,
+      "requirements": [{ "affixId": "affix.quantum.control", "minStacks": 1 }],
+      "excludedAffixIds": [],
+      "effects": [
+        {
+          "kind": "cooldown-aura",
+          "skillId": "skill.tower.quantum",
+          "rate": 0.2,
+          "excludeTargetKind": "tower.quantum"
+        }
+      ],
+      "description": "冷却期间，索敌范围内友方非量子塔的防御塔获得20%冷却回复速度",
+      "tags": ["tower", "aura"]
+    }
+  ]
+}

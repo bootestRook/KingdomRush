@@ -1,0 +1,162 @@
+{
+  "id": "map.emerald-bastion.desert-loop",
+  "name": "绿境壁垒·荒漠环路",
+  "designSize": {
+    "width": 1080,
+    "height": 1920
+  },
+  "backgroundAsset": "/assets/map/desert-straight-base-v3.png",
+  "paths": [
+    {
+      "id": "route.left",
+      "laneWidth": 120,
+      "curveType": "catmull-rom",
+      "laneOffsets": [
+        -48,
+        -24,
+        0,
+        24,
+        48
+      ],
+      "points": [
+        { "x": 500, "y": 80 },
+        { "x": 585.8570556640625, "y": 229.26784965083763 },
+        { "x": 467, "y": 430.9822596879158 },
+        { "x": 249.8570556640625, "y": 560.6964606795971 },
+        { "x": 376.8575439453125, "y": 717.9645234448417 },
+        { "x": 663.71435546875, "y": 829.3929895151146 },
+        { "x": 807.5718994140625, "y": 901.8393413645846 },
+        { "x": 837.28564453125, "y": 1013.2678074348572 },
+        { "x": 875.1434936523438, "y": 1123.678695444826 },
+        { "x": 859.4296875, "y": 1231.9286949203047 },
+        { "x": 786.1429443359375, "y": 1282.6609978573485 },
+        { "x": 713.0003051757812, "y": 1316.3751133998169 },
+        { "x": 631.8569946289062, "y": 1360.3751169602 },
+        { "x": 561.1433105468751, "y": 1421.6428196180457 },
+        { "x": 549.71484375, "y": 1482.7863767759723 },
+        { "x": 541.4285888671875, "y": 1570.2130663176813 }
+      ]
+    },
+    {
+      "id": "route.right",
+      "laneWidth": 120,
+      "curveType": "catmull-rom",
+      "laneOffsets": [
+        -48,
+        -24,
+        0,
+        24,
+        48
+      ],
+      "points": [
+        { "x": 987.1428833007812, "y": 563.6789395854353 },
+        { "x": 907.00048828125, "y": 729.8393510284836 },
+        { "x": 823.5713500976562, "y": 886.9822256099557 },
+        { "x": 865.8573608398438, "y": 1185.8390982412277 },
+        { "x": 732.14306640625, "y": 1314.4108737684332 },
+        { "x": 568.7142944335938, "y": 1408.6963965926873 },
+        { "x": 542.0007934570312, "y": 1567.2841114257742 }
+      ]
+    }
+  ],
+  "buildSpots": [
+    {
+      "id": "build-spot.01",
+      "x": 429,
+      "y": 581,
+      "radius": 58,
+      "tags": ["upper", "left"]
+    },
+    {
+      "id": "build-spot.02",
+      "x": 422,
+      "y": 870,
+      "radius": 58,
+      "tags": ["middle", "left"]
+    },
+    {
+      "id": "build-spot.03",
+      "x": 685,
+      "y": 934,
+      "radius": 58,
+      "tags": ["middle", "right"]
+    },
+    {
+      "id": "build-spot.04",
+      "x": 686,
+      "y": 1129,
+      "radius": 58,
+      "tags": ["lower-middle", "right"]
+    },
+    {
+      "id": "build-spot.05",
+      "x": 827,
+      "y": 683,
+      "radius": 58,
+      "tags": ["upper", "right"]
+    },
+    {
+      "id": "build-spot.06",
+      "x": 187,
+      "y": 749,
+      "radius": 58,
+      "tags": ["middle", "outer-left"]
+    },
+    {
+      "id": "build-spot.07",
+      "x": 330,
+      "y": 1382,
+      "radius": 58,
+      "tags": ["lower", "left"]
+    },
+    {
+      "id": "build-spot.08",
+      "x": 753,
+      "y": 1382,
+      "radius": 58,
+      "tags": ["lower", "right"]
+    }
+  ],
+  "anchors": [
+    {
+      "id": "anchor.enemy-gate",
+      "kind": "enemy-gate",
+      "x": 540,
+      "y": 132.41,
+      "tags": ["spawn"]
+    },
+    {
+      "id": "anchor.enemy-goal",
+      "kind": "enemy-goal",
+      "x": 540,
+      "y": 1568.82,
+      "tags": ["goal-line"]
+    },
+    {
+      "id": "anchor.wall",
+      "kind": "wall",
+      "x": 540,
+      "y": 1655.17,
+      "width": 1080,
+      "height": 292.32,
+      "asset": "/assets/sprites/wall-fortress/wall.png",
+      "tags": ["fortress"]
+    },
+    {
+      "id": "anchor.player",
+      "kind": "player",
+      "x": 547.2,
+      "y": 1856.67,
+      "asset": "/assets/sprites/player-gunner/final/clean.png",
+      "tags": ["defender"]
+    },
+    {
+      "id": "anchor.player-muzzle",
+      "kind": "muzzle",
+      "x": 550.1,
+      "y": 1804.56,
+      "tags": ["weapon-origin"]
+    }
+  ],
+  "tags": ["portrait", "straight-route", "eight-build-spots"]
+}

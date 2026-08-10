@@ -1,0 +1,58 @@
+{
+  "id": "status-catalog.emerald-bastion",
+  "statuses": [
+    {
+      "id": "status.armor-break",
+      "name": "破甲",
+      "durationMs": 3000,
+      "reapplyPolicy": "refresh",
+      "effects": [{ "kind": "damage-taken-rate", "rate": 0.5 }],
+      "tags": ["vulnerability"]
+    },
+    {
+      "id": "status.vulnerability",
+      "name": "易伤",
+      "durationMs": 3000,
+      "reapplyPolicy": "refresh",
+      "effects": [{ "kind": "damage-taken-rate", "rate": 0.5 }],
+      "tags": ["vulnerability"]
+    },
+    {
+      "id": "status.burn",
+      "name": "燃烧",
+      "durationMs": 3000,
+      "reapplyPolicy": "ignore",
+      "effects": [
+        {
+          "kind": "damage-over-time",
+          "damageCoefficient": 0.1,
+          "damageType": "fire",
+          "tickMs": 1000
+        }
+      ],
+      "tags": ["dot"]
+    },
+    {
+      "id": "status.freeze",
+      "name": "冻结",
+      "durationMs": 2000,
+      "reapplyPolicy": "ignore",
+      "effects": [
+        { "kind": "movement-disabled" },
+        { "kind": "attack-disabled" }
+      ],
+      "tags": ["control"]
+    },
+    {
+      "id": "status.paralysis",
+      "name": "麻痹",
+      "durationMs": 1000,
+      "reapplyPolicy": "ignore",
+      "effects": [
+        { "kind": "movement-disabled" },
+        { "kind": "attack-disabled" }
+      ],
+      "tags": ["control"]
+    }
+  ]
+}

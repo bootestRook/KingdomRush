@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="36" viewBox="0 0 1000 36" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wall-health" x1="0" x2="1">
+      <stop offset="0" stop-color="#159447"/>
+      <stop offset="1" stop-color="#70e35b"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="992" height="28" rx="14" fill="url(#wall-health)"/>
+  <path d="M20 11h960" stroke="#d9ffd1" stroke-linecap="round" stroke-width="4" opacity=".55"/>
+</svg>

@@ -1,0 +1,45 @@
+{
+  "id": "buff-catalog.emerald-bastion",
+  "buffs": [
+    {
+      "id": "buff.elite-half-hp-haste",
+      "name": "精英半血疾行",
+      "trigger": {
+        "type": "self-hp-ratio-at-or-below",
+        "threshold": 0.5,
+        "once": true
+      },
+      "target": "caster",
+      "durationSec": 0,
+      "stackPolicy": "refresh",
+      "maxStacks": 1,
+      "modifiers": [
+        {
+          "attribute": "moveSpeedMultiplier",
+          "operator": "multiply",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "id": "buff.boss-half-hp-haste",
+      "name": "BOSS 半血狂奔",
+      "trigger": {
+        "type": "self-hp-ratio-at-or-below",
+        "threshold": 0.5,
+        "once": true
+      },
+      "target": "caster",
+      "durationSec": 0,
+      "stackPolicy": "refresh",
+      "maxStacks": 1,
+      "modifiers": [
+        {
+          "attribute": "moveSpeedMultiplier",
+          "operator": "multiply",
+          "value": 2
+        }
+      ]
+    }
+  ]
+}

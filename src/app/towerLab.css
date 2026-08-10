@@ -1,0 +1,365 @@
+.tower-lab-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 368px;
+  width: 100%;
+  height: 100%;
+  color: #e9f1da;
+  background:
+    radial-gradient(circle at 30% 15%, rgb(48 112 84 / 25%), transparent 38%),
+    #06110e;
+}
+
+.tower-lab-stage {
+  display: grid;
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  place-items: center;
+  overflow: hidden;
+  background: #071713;
+}
+
+#tower-lab-game,
+#tower-lab-game canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#tower-lab-game canvas {
+  object-fit: contain;
+}
+
+.tower-lab-loading {
+  display: grid;
+  position: absolute;
+  inset: 0;
+  place-items: center;
+  color: #cfe8bf;
+  background: rgb(4 19 14 / 86%);
+  font-size: 14px;
+  letter-spacing: 0.08em;
+}
+
+.tower-lab-panel {
+  display: flex;
+  position: relative;
+  z-index: 2;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+  padding: 22px 20px max(22px, env(safe-area-inset-bottom));
+  overflow: auto;
+  border-left: 1px solid rgb(156 206 169 / 17%);
+  background:
+    linear-gradient(180deg, rgb(13 39 31 / 97%), rgb(7 22 18 / 99%)), #0d271f;
+  box-shadow: -18px 0 45px rgb(0 0 0 / 28%);
+}
+
+.tower-lab-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.tower-lab-header h1,
+.tower-lab-header p,
+.lab-status-card h2,
+.section-heading h2 {
+  margin: 0;
+}
+
+.tower-lab-header h1 {
+  margin-top: 4px;
+  color: #f5e5a4;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.tower-lab-header p {
+  margin-top: 6px;
+  color: #91b4a3;
+  font-size: 12px;
+}
+
+.eyebrow {
+  color: #75d2a3;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 0.17em;
+}
+
+.back-link {
+  flex: 0 0 auto;
+  padding: 6px 8px;
+  border: 1px solid rgb(151 203 168 / 24%);
+  border-radius: 7px;
+  color: #acd5bd;
+  font-size: 11px;
+  text-decoration: none;
+}
+
+.back-link:hover,
+.back-link:focus-visible {
+  border-color: #e0cf84;
+  color: #fff0ae;
+}
+
+.tower-picker {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.tower-picker-button,
+.button-row button,
+.speed-row button,
+.effect-grid button,
+.reset-button,
+.trigger-button {
+  border: 1px solid rgb(147 201 168 / 20%);
+  border-radius: 8px;
+  background: rgb(255 255 255 / 4%);
+  color: #b9d1c2;
+  cursor: pointer;
+  transition:
+    border-color 140ms ease,
+    background 140ms ease,
+    color 140ms ease,
+    transform 140ms ease;
+}
+
+.tower-picker-button {
+  display: grid;
+  min-width: 0;
+  min-height: 66px;
+  padding: 4px 2px;
+  place-items: center;
+  gap: 1px;
+  font-size: 10px;
+}
+
+.tower-picker-button img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.tower-picker-button.active,
+.tower-picker-button:hover,
+.tower-picker-button:focus-visible,
+.button-row button.selected,
+.speed-row button.selected,
+.effect-grid button.selected {
+  border-color: var(--tower-color, #f5dd8c);
+  background: color-mix(in srgb, var(--tower-color, #f5dd8c) 18%, transparent);
+  color: #fff1b6;
+}
+
+.tower-picker-button:active,
+.button-row button:active,
+.speed-row button:active,
+.effect-grid button:active,
+.trigger-button:active,
+.reset-button:active {
+  transform: translateY(1px);
+}
+
+.lab-status-card,
+.lab-control-section {
+  padding: 12px;
+  border: 1px solid rgb(150 203 168 / 16%);
+  border-radius: 10px;
+  background: rgb(2 17 13 / 44%);
+}
+
+.status-title-row,
+.section-heading,
+.range-row,
+.check-row {
+  display: flex;
+  align-items: center;
+}
+
+.status-title-row,
+.section-heading {
+  justify-content: space-between;
+}
+
+.lab-status-card h2 {
+  margin-top: 3px;
+  font-size: 18px;
+}
+
+.effect-count {
+  padding: 4px 7px;
+  border: 1px solid rgb(234 215 137 / 30%);
+  border-radius: 99px;
+  color: #f5df8b;
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.status-grid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 5px 12px;
+  margin-top: 12px;
+  color: #83a896;
+  font-size: 11px;
+}
+
+.status-grid strong {
+  overflow: hidden;
+  color: #e7f0d6;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.section-heading {
+  margin-bottom: 10px;
+}
+
+.section-heading h2 {
+  color: #e8edcf;
+  font-size: 13px;
+}
+
+.section-heading span {
+  color: #67937e;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+
+.range-row {
+  gap: 10px;
+}
+
+.range-row input {
+  flex: 1;
+  accent-color: #e8ca6e;
+}
+
+.range-row output {
+  min-width: 43px;
+  color: #f4dc88;
+  font-family: Consolas, monospace;
+  font-size: 12px;
+  text-align: right;
+}
+
+.check-row {
+  gap: 7px;
+  margin-top: 9px;
+  color: #aac5b2;
+  font-size: 11px;
+}
+
+.check-row input {
+  accent-color: #6fe0ad;
+}
+
+.asset-note {
+  margin: 9px 0 0;
+  color: #e1a873;
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.button-row,
+.speed-row,
+.effect-grid {
+  display: grid;
+  gap: 6px;
+}
+
+.button-row {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.speed-row {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 7px;
+}
+
+.effect-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.button-row button,
+.speed-row button,
+.effect-grid button {
+  min-height: 32px;
+  padding: 4px;
+  font-size: 11px;
+}
+
+.trigger-button,
+.reset-button {
+  width: 100%;
+  min-height: 40px;
+  margin-top: 9px;
+  color: #fff0ad;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.trigger-button {
+  border-color: rgb(230 198 105 / 50%);
+  background: linear-gradient(
+    180deg,
+    rgb(173 130 49 / 60%),
+    rgb(89 65 27 / 80%)
+  );
+}
+
+.reset-button {
+  border-color: rgb(150 203 168 / 22%);
+  color: #adcdbb;
+}
+
+@media (max-width: 900px) {
+  .tower-lab-shell {
+    grid-template-columns: 1fr;
+    grid-template-rows: minmax(310px, 52dvh) minmax(0, 1fr);
+  }
+
+  .tower-lab-panel {
+    border-top: 1px solid rgb(156 206 169 / 17%);
+    border-left: 0;
+    box-shadow: 0 -18px 45px rgb(0 0 0 / 28%);
+  }
+}
+
+@media (max-width: 520px) {
+  .tower-lab-panel {
+    padding: 16px 12px max(18px, env(safe-area-inset-bottom));
+  }
+
+  .tower-lab-header h1 {
+    font-size: 19px;
+  }
+
+  .tower-picker-button {
+    min-height: 58px;
+  }
+
+  .tower-picker-button img {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tower-picker-button,
+  .button-row button,
+  .speed-row button,
+  .effect-grid button,
+  .reset-button,
+  .trigger-button {
+    transition: none;
+  }
+}

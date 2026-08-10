@@ -1,0 +1,16 @@
+{
+  "source": "F:\\GameResearch\\KingdomRushAlliance_Extracted\\art_assets\\sprites\\ipadhd_bc3\\go_towers_ray",
+  "frameCount": 45,
+  "directions": [
+    "east",
+    "southeast",
+    "south",
+    "southwest",
+    "west",
+    "northwest",
+    "north",
+    "northeast"
+  ],
+  "baseOffsetY": 65,
+  "note": "提取诡术魔导师塔基与正/背面施法动作，镜像补齐八方向"
+}

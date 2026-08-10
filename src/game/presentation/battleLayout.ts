@@ -1,0 +1,2 @@
+export const LOWER_BATTLEFIELD_Y_OFFSET = -30;
+export const PLAYER_ADDITIONAL_Y_OFFSET = -20;

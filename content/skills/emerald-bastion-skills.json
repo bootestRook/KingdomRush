@@ -1,0 +1,359 @@
+{
+  "id": "skill-catalog.emerald-bastion",
+  "skills": [
+    {
+      "id": "skill.weapon.rifle",
+      "name": "枪械",
+      "ownerKind": "weapon",
+      "activation": {
+        "initialCooldownMs": 500,
+        "cooldownMs": 500,
+        "cooldownStartsAt": "activation",
+        "requiresTarget": true,
+        "maxConcurrentCasts": 1
+      },
+      "targeting": {
+        "origin": "muzzle",
+        "range": 1500,
+        "allowedLayers": ["ground", "air"],
+        "maxTargets": 1,
+        "priority": "nearest-wall",
+        "lockMode": "entity",
+        "refresh": "once",
+        "excludeStatusTags": []
+      },
+      "sequence": {
+        "mode": "single",
+        "shotCount": 1,
+        "projectilesPerShot": 1,
+        "shotIntervalMs": 100,
+        "spreadDeg": 5,
+        "originOffset": { "mode": "fixed", "x": 0, "y": 0 },
+        "refreshTargetPerShot": false
+      },
+      "delivery": {
+        "kind": "projectile",
+        "trajectory": "straight",
+        "speed": 1699.2,
+        "impactPolicy": "cancel-if-dead"
+      },
+      "effects": [
+        {
+          "kind": "damage",
+          "id": "rifle-hit",
+          "damageType": "physical",
+          "coefficient": 0.3,
+          "flatDamage": 0,
+          "penetration": 0,
+          "applyTo": "primary"
+        }
+      ],
+      "presentation": {
+        "effectKey": "weapon-rifle",
+        "projectileKey": "/assets/vfx/projectiles/official/rifle/projectile-1.png"
+      },
+      "tags": ["projectile", "single-target"]
+    },
+    {
+      "id": "skill.tower.gatling",
+      "name": "矮人炮塔",
+      "ownerKind": "tower",
+      "activation": {
+        "initialCooldownMs": 10000,
+        "cooldownMs": 10000,
+        "cooldownStartsAt": "sequence-end",
+        "requiresTarget": true,
+        "maxConcurrentCasts": 1
+      },
+      "targeting": {
+        "origin": "owner",
+        "range": 500,
+        "allowedLayers": ["ground", "air"],
+        "maxTargets": 1,
+        "priority": "nearest-wall",
+        "lockMode": "entity",
+        "refresh": "per-shot",
+        "excludeStatusTags": []
+      },
+      "sequence": {
+        "mode": "duration",
+        "durationMs": 10000,
+        "fireAtStart": true,
+        "projectilesPerShot": 1,
+        "shotIntervalMs": 100,
+        "spreadDeg": 5,
+        "originOffset": { "mode": "alternate-horizontal", "maxX": 12 },
+        "refreshTargetPerShot": true
+      },
+      "delivery": {
+        "kind": "projectile",
+        "trajectory": "straight",
+        "speed": 1600,
+        "impactPolicy": "cancel-if-dead"
+      },
+      "effects": [
+        {
+          "kind": "damage",
+          "id": "gatling-hit",
+          "damageType": "physical",
+          "coefficient": 0.3,
+          "flatDamage": 0,
+          "penetration": 0,
+          "applyTo": "primary"
+        }
+      ],
+      "presentation": {
+        "effectKey": "tower-gatling",
+        "projectileKey": "/assets/vfx/projectiles/research/dwarf/projectile.png"
+      },
+      "tags": ["projectile", "channel"]
+    },
+    {
+      "id": "skill.tower.fuel",
+      "name": "燃油塔",
+      "ownerKind": "tower",
+      "activation": {
+        "initialCooldownMs": 7500,
+        "cooldownMs": 7500,
+        "cooldownStartsAt": "activation",
+        "requiresTarget": true,
+        "maxConcurrentCasts": 1
+      },
+      "targeting": {
+        "origin": "owner",
+        "range": 180,
+        "allowedLayers": ["ground"],
+        "maxTargets": 1,
+        "priority": "nearest-wall",
+        "lockMode": "entity",
+        "refresh": "once",
+        "excludeStatusTags": []
+      },
+      "sequence": {
+        "mode": "single",
+        "shotCount": 1,
+        "projectilesPerShot": 1,
+        "shotIntervalMs": 500,
+        "spreadDeg": 0,
+        "originOffset": { "mode": "fixed", "x": 0, "y": 0 },
+        "refreshTargetPerShot": false
+      },
+      "delivery": {
+        "kind": "projectile",
+        "trajectory": "ballistic",
+        "speed": 700,
+        "impactPolicy": "cancel-if-dead"
+      },
+      "area": {
+        "center": "impact-position",
+        "radius": 100,
+        "allowedLayers": ["ground"],
+        "includePrimaryTarget": true,
+        "priority": "nearest-wall"
+      },
+      "effects": [
+        {
+          "kind": "damage",
+          "id": "fuel-explosion",
+          "damageType": "fire",
+          "coefficient": 1.8,
+          "flatDamage": 0,
+          "penetration": 0,
+          "applyTo": "area"
+        },
+        {
+          "kind": "periodic-area",
+          "id": "fuel-ground-fire",
+          "durationMs": 3000,
+          "tickIntervalMs": 1000,
+          "tickAtStart": false,
+          "area": {
+            "center": "impact-position",
+            "radius": 100,
+            "allowedLayers": ["ground"],
+            "includePrimaryTarget": true
+          },
+          "damage": {
+            "kind": "damage",
+            "id": "fuel-burn",
+            "damageType": "fire",
+            "coefficient": 0.4,
+            "flatDamage": 0,
+            "penetration": 0,
+            "applyTo": "area"
+          }
+        }
+      ],
+      "presentation": {
+        "effectKey": "tower-fuel",
+        "projectileKey": "fuel-shell"
+      },
+      "tags": ["projectile", "ballistic", "area", "periodic"]
+    },
+    {
+      "id": "skill.tower.ice",
+      "name": "冰封塔",
+      "ownerKind": "tower",
+      "activation": {
+        "initialCooldownMs": 4500,
+        "cooldownMs": 4500,
+        "cooldownStartsAt": "activation",
+        "requiresTarget": true,
+        "maxConcurrentCasts": 1
+      },
+      "targeting": {
+        "origin": "owner",
+        "range": 200,
+        "allowedLayers": ["ground", "air"],
+        "maxTargets": 1,
+        "priority": "nearest-wall",
+        "lockMode": "none",
+        "refresh": "once",
+        "excludeStatusTags": []
+      },
+      "sequence": {
+        "mode": "single",
+        "shotCount": 1,
+        "projectilesPerShot": 1,
+        "shotIntervalMs": 0,
+        "spreadDeg": 0,
+        "originOffset": { "mode": "fixed", "x": 0, "y": 0 },
+        "refreshTargetPerShot": false
+      },
+      "delivery": { "kind": "instant" },
+      "area": {
+        "center": "owner",
+        "radius": 210,
+        "allowedLayers": ["ground", "air"],
+        "includePrimaryTarget": true
+      },
+      "effects": [
+        {
+          "kind": "damage",
+          "id": "ice-blast",
+          "damageType": "frost",
+          "coefficient": 0.8,
+          "flatDamage": 0,
+          "penetration": 0,
+          "applyTo": "area"
+        },
+        {
+          "kind": "slow",
+          "id": "ice-slow",
+          "moveSpeedMultiplier": 0.7,
+          "durationMs": 2000,
+          "applyTo": "area"
+        }
+      ],
+      "presentation": { "effectKey": "tower-ice" },
+      "tags": ["instant", "area", "slow"]
+    },
+    {
+      "id": "skill.tower.lightning",
+      "name": "引雷塔",
+      "ownerKind": "tower",
+      "activation": {
+        "initialCooldownMs": 9000,
+        "cooldownMs": 9000,
+        "cooldownStartsAt": "impact",
+        "requiresTarget": true,
+        "maxConcurrentCasts": 1
+      },
+      "targeting": {
+        "origin": "owner",
+        "range": 1200,
+        "allowedLayers": ["ground", "air"],
+        "maxTargets": 1,
+        "priority": "nearest-wall",
+        "lockMode": "position",
+        "refresh": "once",
+        "excludeStatusTags": []
+      },
+      "sequence": {
+        "mode": "single",
+        "shotCount": 1,
+        "projectilesPerShot": 1,
+        "shotIntervalMs": 0,
+        "spreadDeg": 0,
+        "originOffset": { "mode": "fixed", "x": 0, "y": 0 },
+        "refreshTargetPerShot": false
+      },
+      "delivery": { "kind": "delayed-position", "delayMs": 3000 },
+      "area": {
+        "center": "locked-position",
+        "radius": 180,
+        "allowedLayers": ["ground", "air"],
+        "includePrimaryTarget": true
+      },
+      "effects": [
+        {
+          "kind": "damage",
+          "id": "lightning-strike",
+          "damageType": "lightning",
+          "coefficient": 3,
+          "flatDamage": 0,
+          "penetration": 0,
+          "applyTo": "area"
+        }
+      ],
+      "presentation": { "effectKey": "tower-lightning" },
+      "tags": ["delayed", "area", "position-lock"]
+    },
+    {
+      "id": "skill.tower.quantum",
+      "name": "量子塔",
+      "ownerKind": "tower",
+      "activation": {
+        "initialCooldownMs": 12000,
+        "cooldownMs": 12000,
+        "cooldownStartsAt": "effect-end",
+        "requiresTarget": true,
+        "maxConcurrentCasts": 1
+      },
+      "targeting": {
+        "origin": "owner",
+        "range": 250,
+        "allowedLayers": ["ground", "air"],
+        "maxTargets": 3,
+        "priority": "nearest-wall",
+        "lockMode": "entity",
+        "refresh": "once",
+        "excludeStatusTags": ["quantum-captured"]
+      },
+      "sequence": {
+        "mode": "single",
+        "shotCount": 1,
+        "projectilesPerShot": 1,
+        "shotIntervalMs": 0,
+        "spreadDeg": 0,
+        "originOffset": { "mode": "fixed", "x": 0, "y": 0 },
+        "refreshTargetPerShot": false
+      },
+      "delivery": { "kind": "instant" },
+      "effects": [
+        {
+          "kind": "capture-control",
+          "id": "quantum-domain",
+          "durationMs": 5000,
+          "transitionMs": 3000,
+          "anchor": "owner",
+          "movement": "disabled",
+          "visibilityDuringHold": "hidden",
+          "targetableDuringHold": false,
+          "saveAndRestore": true,
+          "releaseDamage": {
+            "kind": "damage",
+            "id": "quantum-collapse",
+            "damageType": "energy",
+            "coefficient": 1.2,
+            "flatDamage": 0,
+            "penetration": 0,
+            "applyTo": "primary"
+          }
+        }
+      ],
+      "presentation": { "effectKey": "tower-quantum" },
+      "tags": ["control", "capture", "restore"]
+    }
+  ]
+}
